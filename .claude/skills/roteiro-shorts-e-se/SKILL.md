@@ -1,6 +1,6 @@
 ---
 name: roteiro-shorts-e-se
-description: Escreve roteiros de YouTube Shorts no formato "E se você..." (histórias animadas de 60 s, voz de IA, bonecos de palito) com fatos reais checados. Use ao criar ideias, ganchos ou roteiros para o canal de histórias "E se...", inclusive no nicho de futebol.
+description: Escreve roteiros e define o visual de YouTube Shorts no formato "E se você..." (histórias animadas de 60 s, voz de IA, bonecos de palito em cenário 3D) com fatos reais checados. Use ao criar ideias, ganchos, roteiros ou a animação do canal de histórias "E se...", inclusive no nicho de futebol.
 ---
 
 # Roteiros de Shorts "E se você..."
@@ -85,10 +85,57 @@ Marque os blocos no roteiro entre colchetes: `[GANCHO]`, `[POR QUÊ]`, `[VOLTA �
 
 ## Diretrizes visuais (para a animação)
 
-- Bonecos de palito com cabeça redonda; cenários coloridos com profundidade (look 3D).
-- Legenda palavra por palavra, grande, a ~2/3 da altura.
-- Ano no canto a cada salto no tempo.
-- Uma cena nova a cada 2–4 s — cada frase do roteiro vira uma cena.
+Aprendidas em rodadas de correção do primeiro Short (Torre de Pisa). Sempre que possível,
+anexe frames das referências (ex.: `referencia_estilo.jpg`) ao pedir a animação —
+imagem de referência funciona muito melhor que descrição.
+
+### Fluxo de aprovação visual
+1. Antes de animar o vídeo inteiro, gerar **3 frames parados** (1 close, 1 plano médio, 1 plano aberto).
+2. A pessoa aprova (ou pede correção) → só então animar os 60 s.
+3. Elementos já aprovados (ex.: personagens) **não devem ser alterados** em rodadas seguintes; corrigir só o que foi pedido.
+
+### Personagens (estilo 2.5D)
+- Aparência de desenho 2D chapado (cel-shading) com **contorno preto grosso**, sobre cenário 3D.
+- **Cabeça enorme e redonda** (≈ altura do tronco), branca/off-white, com leve sombreamento — sem estourar de brilho; contorno sempre visível.
+- Tronco em formato de **cápsula estreita** com roupa detalhada (colete, suspensório, avental, faixa, gravata-borboleta); braços e pernas = palitos pretos finos.
+- Rosto simples e **muito expressivo**: olhos de bolinha/arregalados, sobrancelhas grossas, boca grande (sorrisão com dentes, susto), gotas de suor quando nervoso.
+- Cada personagem com **1 acessório marcante** e visual diferente dos outros (chapéu, cor de roupa, bigode, óculos, capacete).
+- Personagens se mexem o tempo todo (gesticulam, piscam, reagem).
+
+### Enquadramento e câmera
+- Personagem ocupa **40–70% da altura** da tela na maioria das cenas; planos só de cenário no máximo 1 a cada 4 cenas.
+- Personagem **sempre inteiro ou da cintura pra cima**, centralizado ou no terço. **Nunca** cortar rosto na borda, mostrar só pernas ou só parede/textura.
+- Toda cena (exceto plano de situação) tem pelo menos 1 personagem reagindo.
+- Variar planos: close, médio, contra-plongée, por cima do ombro, detalhe.
+- Câmera sempre com movimento leve (push-in, dolly, pan); um pouco abaixo da altura dos olhos, lente levemente grande-angular.
+- Corte a cada 2–4 s (1 frase do roteiro = 1 cena).
+- Cortes laterais de terreno/subsolo: camadas de terra com cores distintas e bem legíveis, com personagem ao lado explicando.
+
+### Cor e luz
+- **Sem névoa/haze, sem bloom exagerado, sem filtro de cor único** (erro já cometido: tudo laranja).
+- Cada elemento com sua cor própria e saturada: céu azul, grama verde, pedra bege/cinza, madeira marrom, roupas coloridas.
+- Cada cenário pode ter paleta própria (mina quente, cidade azulada, campo verde), mas com separação de cores.
+- Luz principal quente e lateral (sol mais baixo) com **sombras longas e definidas**; oclusão de ambiente nos cantos; preenchimento azulado suave nas sombras; fontes de luz visíveis (lampiões, janelas) quando fizer sentido.
+
+### Cenário
+- **Nada de superfícies lisas de cor única** (erro já cometido: "cara de maquete"). Pedra com blocos irregulares, rachaduras e manchas; madeira com tábuas, veio e pregos; muros com variação de tom e desgaste.
+- Chão com variação: grama com tufos, flores e trevos; caminhos de terra batida com pedrinhas.
+- Estilo levemente pintado/estilizado, rico em detalhe. Se usar Blender/three.js: texturas procedurais ou de bibliotecas gratuitas (ex.: Poly Haven).
+- **Cenário cheio, mas organizado**: objetos de época com função na história (ferramentas, caixotes, placas com texto em português, papéis, carrinho de mão, andaimes com cordas). Evitar áreas vazias de chão.
+- Sempre **1 objeto em primeiro plano**, perto da câmera e levemente desfocado, emoldurando a cena.
+- **Três camadas** em cada plano: primeiro plano, personagem, fundo (fundo levemente desfocado e mais claro/azulado pela distância).
+- Não repetir o mesmo elemento decorativo em todas as cenas (erro já cometido: bandeirinhas em todo frame).
+- Objetos de fundo devem continuar reconhecíveis (erro já cometido: domo virou mancha borrada flutuando).
+
+### Texto na tela
+- Legenda palavra por palavra sincronizada com a narração: **1 a 2 palavras por vez**, em **minúsculas normais** (maiúscula só em nome próprio/início de frase).
+- **Espaço correto entre palavras** (erro já cometido: "OCAMPANÁRIO", "SEAPERTANDO").
+- Fonte sans-serif bold, branca, **100% opaca**, sombra/contorno escuro fino; tamanho médio (≤ 1/3 da largura da tela).
+- Posição fixa a ~70% da altura, sobre corpo/fundo, **nunca sobre o rosto**.
+- Selo de ano/local no topo, só nos saltos de tempo.
+
+### Formato
+- Vertical 1080x1920, ~60 s, 30 fps.
 
 ## Fluxo de trabalho
 
@@ -97,7 +144,9 @@ Marque os blocos no roteiro entre colchetes: `[GANCHO]`, `[POR QUÊ]`, `[VOLTA �
 3. Propor 3 ganchos no estilo aprovado → pessoa escolhe.
 4. Escrever o roteiro nos 5 blocos (~150–170 palavras).
 5. Listar "Fatos checados" com fontes.
-6. (Depois) Pessoa gera a voz de IA → Claude anima o Short.
+6. Pessoa gera a voz de IA.
+7. Claude gera 3 frames de teste (close, médio, aberto) seguindo as Diretrizes visuais → pessoa aprova.
+8. Claude anima o Short completo.
 
 ## Exemplos aprovados
 
